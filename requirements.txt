@@ -1,0 +1,16 @@
+requests==2.32.3
+beautifulsoup4==4.12.3
+scrapy==2.11.2
+selenium==4.22.0
+python-whois==0.9.4
+dnspython==2.6.1
+censys==2.2.10
+shodan==1.31.0
+elasticsearch==8.14.0
+flask==3.0.3
+sqlalchemy==2.0.30
+pydantic==2.7.3
+click==8.1.7
+rich==13.7.1
+reportlab==4.2.0
+pytest==8.2.1
